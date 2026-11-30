@@ -27,6 +27,14 @@ Contrast stores imported data, saved definitions, and dashboards for the workspa
 
 [Documentation](https://docs.contrastdb.com/mcp) · [Privacy](https://contrastdb.com/privacy) · [Terms](https://contrastdb.com/terms) · [Support](https://contrastdb.com/support)
 
+## MCP Registry
+
+Contrast is listed in the official MCP Registry as `io.github.contrastdata/contrast`.
+
+## Release checklist
+
+- `server.json`'s version must be bumped alongside the plugin manifests.
+
 ## License
 
 The plugin configuration, skill, and documentation are MIT licensed. The Contrast service is subject to its terms. Brand names and logos are reserved for identifying Contrast.
