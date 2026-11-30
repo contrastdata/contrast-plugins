@@ -1,10 +1,10 @@
 {
   "name": "contrast",
-  "version": "0.7.2",
+  "version": "0.7.4",
   "description": "Connect your data, query your warehouse, and build dashboards with Contrast.",
   "author": {
-    "name": "Contrast",
-    "email": "support@embrasure.ai"
+    "name": "Deepslate Inc. (Contrast)",
+    "email": "support@contrastdb.com"
   },
   "homepage": "https://contrastdb.com",
   "keywords": [
