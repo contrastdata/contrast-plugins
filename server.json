@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.contrastdata/contrast",
+  "title": "Contrast",
+  "description": "Connect sources, query your warehouse, and build dashboards with Contrast.",
+  "version": "0.7.4",
+  "websiteUrl": "https://contrastdb.com",
+  "repository": { "url": "https://github.com/contrastdata/contrast-plugins", "source": "github" },
+  "remotes": [ { "type": "streamable-http", "url": "https://contrastdb.com/api/mcp" } ]
+}
