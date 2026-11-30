@@ -58,7 +58,7 @@ Tell the user which case applies:
   their own terminal.
 - **Signed in, tools still missing.** Codex Auth `OAuth`. Check whether Contrast is up:
   ```sh
-  curl -sS -m 10 -o /dev/null -w '%{http_code}\n' https://api.embrasure.ai/health
+  curl -sS -m 10 -o /dev/null -w '%{http_code}\n' https://api.contrastdb.com/health
   curl -sS -m 10 -o /dev/null -w '%{http_code}\n' -X POST -H 'Content-Type: application/json' -d '{}' https://contrastdb.com/api/mcp
   ```
   `200` then `401` means Contrast is up. The `401` only shows the endpoint is
