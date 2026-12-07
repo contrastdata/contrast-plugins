@@ -1,7 +1,7 @@
 {
   "name": "contrast",
   "metadata": {
-    "description": "Your data warehouse, analytics, and beautiful dashboards, one prompt away"
+    "description": "Connect data to Lakeserve and query it with SQL."
   },
   "owner": {
     "name": "Contrast",
