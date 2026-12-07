@@ -1,7 +1,7 @@
 {
   "name": "contrast",
-  "version": "0.7.4",
-  "description": "Connect your data, query your warehouse, and build dashboards with Contrast.",
+  "version": "0.7.5",
+  "description": "Connect data to Lakeserve and query it with SQL.",
   "author": {
     "name": "Deepslate Inc. (Contrast)",
     "email": "support@contrastdb.com"
@@ -10,11 +10,10 @@
   "keywords": [
     "data",
     "warehouse",
-    "analytics",
-    "one-prompt",
+    "lakeserve",
+    "iceberg",
     "sql",
     "ingestion",
-    "context",
     "mcp"
   ],
   "license": "MIT",
