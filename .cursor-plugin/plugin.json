@@ -1,7 +1,7 @@
 {
   "name": "contrast",
   "version": "0.7.5",
-  "description": "Connect data to Lakeserve and query it with SQL.",
+  "description": "Connect data to Lakeserve and query it with read-only SQL. When you ask, tools can create, update, or delete BI objects, definitions, sources, ingestion, and pipelines in your Contrast workspace, publish a dashboard share link or a pipeline's warehouse table, and store or remove source credentials. No tool sends messages, takes payment, or changes user access.",
   "author": {
     "name": "Deepslate Inc. (Contrast)",
     "email": "support@contrastdb.com"

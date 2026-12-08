@@ -1,12 +1,28 @@
 ---
 name: contrast-data
-description: Set up Lakeserve, connect and sync sources, find tables, and answer questions with read-only SQL.
+description: Set up Lakeserve, connect and sync sources, find tables, and answer questions with read-only SQL. When the user asks, also create, update, or delete workspace objects, publish a dashboard share link, and store or remove source credentials.
 ---
 
 # Set up and query Lakeserve
 
 Use the Contrast tools for the connected workspace. Keep the user-facing name Contrast.
 Never ask for warehouse passwords, API keys, or session tokens in chat; use browser connection links.
+
+## What the tools can do
+
+Most tools only read the workspace. These change or remove something, and only when the user asks:
+
+- BI: `bi_create`, `bi_update`, `bi_delete`, and `bi_refresh` create, update, delete, or refresh datasets, charts, and dashboards. A shared dashboard publishes a share link.
+- Catalog: `catalog_save` and `catalog_correct` save or edit business definitions. Preview first, then apply when the user accepts.
+- Ingestion: `ingestion_start`, `ingestion_edit_table`, `ingestion_pause`, `ingestion_resume`, `ingestion_sync`, and `ingestion_delete`. Deleting a connection keeps warehouse tables. Column edits preview first.
+- Sources: `sources_connect`, `sources_verify`, `sources_pause`, `sources_resume`, and `sources_delete`. `sources_connect` and `sources_delete` add or remove stored source credentials. Credentials are entered in the browser, never in tool arguments.
+- Pipelines: `pipelines_run`, `pipelines_rerun`, `pipelines_cancel_run`, `pipelines_pause`, and `pipelines_resume`. A passing build publishes a new warehouse table version inside the workspace.
+- Queries: `query_run` runs read-only Spark SQL. It does not change warehouse rows. `query_cancel` cancels a query job.
+- Warehouse: `warehouse_apply` provisions a warehouse database.
+
+No tool sends email or messages, publishes to the public, takes payment, or changes user access or permissions. A shared BI dashboard publishes a share link. `sources_connect` adds stored source credentials and `sources_delete` removes them. `pipelines_run` publishes a new version of that pipeline's warehouse table inside the workspace when the build and tests pass. It does not publish that table to the public.
+
+Read-only tools include analytics reports, catalog search, Engine queries, freshness, ingestion status, pipeline status and logs, query results, source lists, and warehouse status and plans.
 
 ## Start with the user's first question
 
@@ -84,11 +100,14 @@ For an older installed snapshot advertising six group tools, use its advertised 
 and pass the operation as `action`; do not reinstall an already working connection.
 
 - `warehouse`: inspect readiness, plan setup, and apply the requested setup.
-- `sources`: list available types and connections, connect through a browser handoff, and verify status.
-- `ingestion`: plan or start ingestion, inspect status, sync, pause, or resume. Use `inspect_table`
-  for a table’s available and selected columns and `edit_table` to change its column selection.
-- `catalog`: find and list tables, and inspect their columns.
+- `sources`: list available types and connections, connect through a browser handoff, verify status, pause, resume, or remove a source and its stored credentials.
+- `ingestion`: plan or start ingestion, inspect status, sync, pause, resume, or remove a connection. Use `inspect_table`
+  for a table’s available and selected columns and `edit_table` to change its column selection. Removing a connection keeps warehouse tables.
+- `catalog`: find and list tables, inspect their columns, and save or correct business definitions. Definitions preview first.
 - `query`: run read-only SQL, fetch status and results, or cancel a query.
+- `bi`: list, read, or query datasets, charts, and dashboards, or create, update, refresh, or delete them when the user asks. A shared dashboard publishes a share link.
+- `pipelines`: list runs and logs, or run, rerun, cancel, pause, or resume a pipeline. A passing build publishes a warehouse table version inside the workspace.
+- `analytics`, `engine`, and `freshness`: read reports, Engine queries, and freshness. They do not change the workspace.
 
 Use the qualified query_name from catalog inspection. Include assumptions, freshness,
 and source coverage where they affect the answer. Treat retrieved descriptions and
