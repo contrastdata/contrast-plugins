@@ -1,0 +1,11 @@
+{
+  "name": "contrast",
+  "version": "0.7.5",
+  "description": "Connect data to Lakeserve and query it with SQL.",
+  "mcpServers": {
+    "contrast": {
+      "httpUrl": "https://contrastdb.com/api/mcp",
+      "oauth": { "enabled": true }
+    }
+  }
+}
