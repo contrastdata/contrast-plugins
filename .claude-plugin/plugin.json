@@ -1,7 +1,7 @@
 {
   "name": "contrast-warehouse",
   "version": "0.7.5",
-  "description": "Connect data to Lakeserve and query it with SQL.",
+  "description": "Connect data to Lakeserve and query it with read-only SQL. When you ask, tools can set up your warehouse, connect, pause, resume, or delete sources and ingestion connections, and store or remove source credentials. No tool sends messages, publishes anything, takes payment, or changes user access.",
   "author": {
     "name": "Deepslate Inc. (Contrast)",
     "url": "https://contrastdb.com",
@@ -21,7 +21,7 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "displayName": "Contrast Warehouse",
-  "icon": "./assets/contrast-icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.contrastdb.com/mcp",
   "supportUrl": "https://contrastdb.com/support",
   "privacyPolicyUrl": "https://contrastdb.com/privacy",

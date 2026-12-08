@@ -1,12 +1,25 @@
 ---
 name: contrast-data
-description: Set up Lakeserve, connect and sync sources, find tables, and answer questions with read-only SQL.
+description: Set up Lakeserve, connect and sync sources, find tables, and answer questions with read-only SQL. When the user asks, also pause, resume, or delete sources and ingestion connections, and store or remove source credentials.
 ---
 
 # Set up and query Lakeserve
 
 Use the Contrast tools for the connected workspace. Keep the user-facing name Contrast.
 Never ask for warehouse passwords, API keys, or session tokens in chat; use browser connection links.
+
+## What the tools can do
+
+Twelve tools only read the workspace. These change or remove something, and only when the user asks:
+
+- Warehouse: `warehouse_apply` provisions the workspace's warehouse database.
+- Sources: `sources_connect`, `sources_verify`, `sources_pause`, `sources_resume`, and `sources_delete`. `sources_connect` and `sources_delete` add or remove stored source credentials. Credentials are entered in the browser, never in tool arguments.
+- Ingestion: `ingestion_start`, `ingestion_edit_table`, `ingestion_pause`, `ingestion_resume`, `ingestion_sync`, and `ingestion_delete`. Deleting a connection keeps warehouse tables. Column edits preview first.
+- Queries: `query_run` runs read-only Spark SQL. It does not change warehouse rows. `query_cancel` cancels a query job.
+
+No tool sends email or messages, publishes anything, takes payment, or changes user access or permissions. No tool deletes warehouse rows.
+
+Read-only tools are the warehouse plan and status, source types, lists and status, ingestion plans, status and table inspection, catalog search, description and listing, and query results.
 
 ## Start with the user's first question
 
@@ -84,9 +97,9 @@ For an older installed snapshot advertising six group tools, use its advertised 
 and pass the operation as `action`; do not reinstall an already working connection.
 
 - `warehouse`: inspect readiness, plan setup, and apply the requested setup.
-- `sources`: list available types and connections, connect through a browser handoff, and verify status.
-- `ingestion`: plan or start ingestion, inspect status, sync, pause, or resume. Use `inspect_table`
-  for a table’s available and selected columns and `edit_table` to change its column selection.
+- `sources`: list available types and connections, connect through a browser handoff, verify status, pause, resume, or remove a source and its stored credentials.
+- `ingestion`: plan or start ingestion, inspect status, sync, pause, resume, or remove a connection. Use `inspect_table`
+  for a table’s available and selected columns and `edit_table` to change its column selection. Removing a connection keeps warehouse tables.
 - `catalog`: find and list tables, and inspect their columns.
 - `query`: run read-only SQL, fetch status and results, or cancel a query.
 
