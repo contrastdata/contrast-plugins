@@ -1,6 +1,6 @@
 # Contrast
 
-Set up Lakeserve, connect your data sources, and query your Iceberg tables from Cursor or Claude Code. The plugin includes the Contrast MCP connection and a setup skill.
+Set up Lakeserve, connect your data sources, and query your Iceberg tables from Claude Code, Codex, Cursor, Gemini CLI or Grok Build. The plugin includes the Contrast MCP connection and a setup skill.
 
 ## Get started
 
@@ -38,6 +38,9 @@ Your Contrast workspace advertises the tools it offers, and your role limits whi
 
 - **Cursor.** Copy this folder to `~/.cursor/plugins/local/contrast`, reload Cursor, then check Customize for the Contrast skill and MCP server.
 - **Claude Code.** Run `/plugin marketplace add contrastdata/contrast-plugins`, then `/plugin install contrast-warehouse@contrast`. To load this folder directly, run `claude --plugin-dir .`, then open `/mcp` to connect `plugin:contrast-warehouse:contrast`.
+- **Gemini CLI.** Run `gemini extensions install https://github.com/contrastdata/contrast-plugins`, then start Gemini and follow the sign-in prompt.
+- **Codex.** Install Contrast from the Codex plugin directory, or run `codex mcp add contrast --url https://contrastdb.com/api/mcp` then `codex mcp login contrast`.
+- **Grok Build.** Install Contrast from the [Grok Build directory](https://grok-build.directory/plugins/contrast), or run `grok plugin install contrastdata/contrast-plugins --trust` and follow the sign-in prompt.
 - **Direct MCP setup.** Use the [Contrast MCP guide](https://docs.contrastdb.com/mcp) to connect without a plugin bundle.
 
 ## Connection and privacy
