@@ -1,7 +1,7 @@
 {
   "name": "contrast",
   "metadata": {
-    "description": "Connect data to Lakeserve and query it with read-only SQL. When you ask, tools can set up your warehouse, connect, pause, resume, or delete sources and ingestion connections, and store or remove source credentials. No tool sends messages, publishes anything, takes payment, or changes user access."
+    "description": "Connect data to Lakeserve and query it with read-only SQL. Contrast provisions your warehouse automatically. When you ask, tools connect, pause, resume, or delete sources and syncs, store or remove source credentials, and send product feedback to the Contrast team. No tool publishes anything, takes payment, or changes user access."
   },
   "owner": {
     "name": "Contrast",
@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "contrast-warehouse",
-      "description": "Connect data to Lakeserve and query it with read-only SQL. When you ask, tools can set up your warehouse, connect, pause, resume, or delete sources and ingestion connections, and store or remove source credentials. No tool sends messages, publishes anything, takes payment, or changes user access.",
+      "description": "Connect data to Lakeserve and query it with read-only SQL. Contrast provisions your warehouse automatically. When you ask, tools connect, pause, resume, or delete sources and syncs, store or remove source credentials, and send product feedback to the Contrast team. No tool publishes anything, takes payment, or changes user access.",
       "source": "./"
     }
   ]
