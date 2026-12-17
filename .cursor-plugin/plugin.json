@@ -1,7 +1,7 @@
 {
   "name": "contrast",
-  "version": "0.7.5",
-  "description": "Connect data to Lakeserve and query it with read-only SQL. When you ask, tools can set up your warehouse, connect, pause, resume, or delete sources and ingestion connections, and store or remove source credentials. No tool sends messages, publishes anything, takes payment, or changes user access.",
+  "version": "0.7.6",
+  "description": "Lakeserve is the fastest real-time database for agents. Connect your data sources and query them with read-only SQL from your agent.",
   "author": {
     "name": "Deepslate Inc. (Contrast)",
     "email": "support@contrastdb.com"
