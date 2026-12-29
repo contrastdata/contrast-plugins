@@ -1,0 +1,16 @@
+{
+  "description": "Saves cloud chats to Contrast. Does nothing on your own computer or without CONTRAST_API_TOKEN.",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ \"$CLAUDE_CODE_REMOTE\" != true ] || [ -z \"$CONTRAST_API_TOKEN\" ] || NODE_USE_ENV_PROXY=1 npx -y @contrastlabs/cli@latest traces hook-handler --agent claude-code --event Stop --cloud --visibility private || exit 1",
+            "timeout": 120
+          }
+        ]
+      }
+    ]
+  }
+}
