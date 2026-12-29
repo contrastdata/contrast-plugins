@@ -1,0 +1,15 @@
+{
+  "name": "contrast-traces",
+  "version": "0.1.0",
+  "description": "Save your Claude cloud chats and project threads to Contrast automatically, after every turn.",
+  "author": {
+    "name": "Deepslate Inc. (Contrast)",
+    "url": "https://contrastdb.com",
+    "email": "support@contrastdb.com"
+  },
+  "homepage": "https://docs.contrastdb.com/trace-intelligence#save-cloud-sessions-automatically",
+  "keywords": ["traces", "sessions", "history", "contrast"],
+  "license": "MIT",
+  "displayName": "Contrast Traces",
+  "repository": "https://github.com/contrastdata/contrast-plugins"
+}
